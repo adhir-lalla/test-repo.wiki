@@ -1,3 +1,3 @@
-Just another Wiki page. Check the first one [here](/Home)
+Just another Wiki page. Check the first one [here](/wiki)
 
 ![Thanda Lion](lion.jpg)
